@@ -1,1 +1,1 @@
-Welcome to the abnfc wiki!@wh11tew0lf
+Welcome to the abnfc wiki! You can login now on [our new portal](https://hackerone.com/)!
